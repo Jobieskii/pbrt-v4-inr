@@ -32,7 +32,14 @@
 [submodule "src/ext/glfw"]
 	path = src/ext/glfw
 	url = https://github.com/glfw/glfw.git
-
 [submodule "src/ext/zlib"]
 	path = src/ext/zlib
 	url = https://github.com/madler/zlib.git
+
+[submodule "pbrt-v4-scenes"]
+	path = scenes
+	url = https://github.com/mmp/pbrt-v4-scenes.git
+
+[submodule "Cool-Chic"]
+	path = experiment/Cool-Chic
+	url = https://github.com/Orange-OpenSource/Cool-Chic.git
